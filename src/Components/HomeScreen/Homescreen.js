@@ -16,7 +16,7 @@ const HomeScreen=()=>{
   const  Team=[{
     id:1,
     Name:"RCB",
-    bg:"rgb(191, 138, 21)",
+    bg:"rgb(191, 138, 20)",
     backgroundImage: "linear-gradient(45deg, rgb(229, 191, 101), rgb(185, 130, 8))",
     image:"https://documents.iplt20.com/ipl/RCB/Logos/Logooutline/RCBoutline.png" ,
    
